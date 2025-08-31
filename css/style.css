@@ -81,7 +81,20 @@
 
 
 
-/* Hero Section - Force Gold to #ffc107 */
+/* Hero Section - Force Gold to #ffac07 */
+.hero {
+  padding-top: 60px;    /* upar space kam */
+  padding-bottom: 60px; /* neeche space kam */
+}
+
+/* Mobile ke liye aur bhi kam */
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+
 .hero h1,
 .hero h3,
 .hero .text-warning,
@@ -106,6 +119,7 @@
   background-color: #ffac07 !important;
   color: #000 !important;
 }
+
 
 
 
